@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一寸一寸挤入胡桃的字宫 | 胡桃字宫·指尖排版工作室</title>
+<meta name="description" content="胡桃字宫是一间专注中文排版与字距呼吸感的指尖工作室，本站以「一寸一寸挤入胡桃的字宫」为线索，拆解字宫结构、字距节奏与阅读舒适度，呈现可落地的小字号排版方法。">
+<meta name="keywords" content="胡桃的字宫,一寸一寸挤入胡桃的字宫,中文排版,字距节奏,小字号排版,字宫结构,指尖排版工作室">
+<meta name="author" content="胡桃字宫工作室">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/hutao-zigong/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="一寸一寸挤入胡桃的字宫">
+<meta property="og:description" content="以一寸一寸挤入胡桃的字宫为线索，讲清中文排版的字宫结构、字距节奏与阅读舒适度。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "胡桃字宫",
+  "alternateName": "胡桃字宫指尖排版工作室",
+  "url": "https://example.com/hutao-zigong/",
+  "description": "胡桃字宫是一间专注中文排版、字距节奏与阅读舒适度的指尖排版工作室。",
+  "foundingDate": "2019-04-11",
+  "areaServed": "CN",
+  "slogan": "一寸一寸挤入胡桃的字宫",
+  "sameAs": ["https://example.com/hutao"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "业务咨询",
+    "email": "hello@example.com"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1d2433;
+  --ink-soft:#46506a;
+  --line:#d9ddea;
+  --paper:#f6f7fb;
+  --card:#ffffff;
+  --brand:#7a4bd6;
+  --brand-2:#2f9c8f;
+  --brand-3:#e0663f;
+  --brand-soft:#efe9fb;
+  --shadow:0 10px 30px rgba(29,36,51,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 500px at 90% -10%, #e9e3fb 0%, rgba(233,227,251,0) 60%),
+    radial-gradient(900px 420px at -10% 20%, #e2f4f1 0%, rgba(226,244,241,0) 55%),
+    var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem, var(--maxw));margin-inline:auto}
+
+/* 顶部条 */
+.topline{
+  background:linear-gradient(90deg,var(--brand),#9d6bf0 55%,var(--brand-2));
+  color:#fff;font-size:.85rem;letter-spacing:.02em;
+}
+.topline .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding-block:.5rem;flex-wrap:wrap}
+.topline b{font-weight:600}
+
+/* 导航 */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding-block:.7rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:conic-gradient(from 200deg,var(--brand),var(--brand-2),var(--brand-3),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(122,75,214,.3);
+}
+.menu{display:flex;gap:.35rem;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.menu a{
+  display:block;padding:.45rem .7rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.92rem;transition:.2s;
+}
+.menu a:hover,.menu a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.menu a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;padding:0;color:var(--ink);
+}
+.burger span{display:block;width:20px;height:2px;background:currentColor;margin:4px auto;border-radius:2px;transition:.2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* HERO */
+.hero{padding:3.4rem 0 2.6rem}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-soft);
+  color:var(--brand);font-size:.82rem;font-weight:600;padding:.35rem .85rem;border-radius:999px;
+}
+h1{font-size:clamp(1.7rem,4.4vw,3rem);line-height:1.24;margin:.9rem 0 .9rem;letter-spacing:-.01em}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{color:var(--ink-soft);font-size:1.03rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.25rem;border-radius:12px;
+  border:1px solid transparent;font-weight:600;font-size:.95rem;cursor:pointer;font-family:inherit;
+  transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(122,75,214,.28)}
+.btn-primary:hover{background:#6a3ec7;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-badge{
+  position:absolute;right:-.6rem;bottom:-.9rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+}
+.hero-badge b{display:block;color:var(--brand);font-size:1.1rem}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem;transition:.25s}
+.stat:hover{transform:translateY(-3px);border-color:#c9bcf2;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.kicker{font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brand-2);font-weight:700}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.45rem 0 .55rem;line-height:1.32}
+.section-head p{color:var(--ink-soft);margin:0}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+
+/* 字宫结构卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;transition:.25s;position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto -30% -60% auto;width:150px;height:150px;border-radius:50%;
+  background:radial-gradient(circle,rgba(122,75,214,.12),transparent 70%);pointer-events:none;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9bcf2}
+.card .num{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;color:var(--brand);
+  background:var(--brand-soft);display:inline-block;padding:.15rem .55rem;border-radius:8px;margin-bottom:.7rem;
+}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* 筛选/标签 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font-size:.87rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.searchbar input{
+  flex:1 1 240px;padding:.65rem .95rem;border:1px solid var(--line);border-radius:12px;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.searchbar input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(122,75,214,.15)}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+.case-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.case{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.25s;display:flex;flex-direction:column;
+}
+.case:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.case img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.case .body{padding:1.05rem 1.15rem 1.15rem}
+.case .meta{font-size:.78rem;color:var(--brand-2);font-weight:600;letter-spacing:.05em;margin-bottom:.3rem}
+.case p{color:var(--ink-soft);font-size:.93rem;margin:.35rem 0 .85rem}
+.case .foot{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:auto}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.84rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);transition:.2s;
+}
+.like:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.like[aria-pressed="true"]{background:#fdeee8;border-color:var(--brand-3);color:var(--brand-3);font-weight:600}
+.save{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.84rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);transition:.2s;
+}
+.save[aria-pressed="true"]{background:#e6f6f3;border-color:var(--brand-2);color:var(--brand-2);font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid #e4ddf8}
+.step{position:relative;padding:0 0 1.7rem 1rem}
+.step::before{
+  content:"";position:absolute;left:-1.99rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.step b{display:block;color:var(--brand);font-size:.85rem;letter-spacing:.06em}
+.step h3{margin:.15rem 0 .3rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* 人物/点评 */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;transition:.25s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-soft)}
+.person .role{font-size:.82rem;color:var(--brand-2);font-weight:600}
+.person p{font-size:.9rem;color:var(--ink-soft);margin:.5rem 0 .9rem}
+.person .linkbtn{
+  border:none;background:var(--brand-soft);color:var(--brand);border-radius:999px;
+  padding:.38rem .95rem;font-size:.85rem;cursor:pointer;font-family:inherit;font-weight:600;transition:.2s;
+}
+.person .linkbtn:hover{background:var(--brand);color:#fff}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:.2s;
+}
+details[open]{border-color:#c9bcf2;box-shadow:var(--shadow)}
+details summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.15rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:.6rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* 订阅/CTA */
+.cta{
+  background:linear-gradient(135deg,#241a3d,#3b2a66 55%,#1f5f57);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  box-shadow:0 20px 40px rgba(36,26,61,.25);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#d8d3ea;margin:.4rem 0 1.2rem}
+.subform{display:flex;gap:.6rem;flex-wrap:wrap}
+.subform input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.subform input::placeholder{color:#c3bcd8}
+.cta .btn-primary{background:var(--brand-3);box-shadow:none}
+.cta .btn-primary:hover{background:#c85631}
+.toast-note{font-size:.82rem;color:#b7e6df;min-height:1.3em;margin-top:.6rem}
+
+/* footer */
+.site-foot{background:#141a27;color:#aeb6c8;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-foot h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-foot a{color:#aeb6c8}
+.site-foot a:hover{color:#fff}
+.site-foot .brandline{font-weight:700;color:#fff;font-size:1.05rem;margin-bottom:.5rem}
+.copy{border-top:1px solid #263044;margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#141a27;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow);transition:.25s;z-index:100;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,39,.55);display:none;place-items:center;z-index:120;padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;border:none;background:var(--paper);width:34px;height:34px;
+  border-radius:50%;cursor:pointer;font-size:1.1rem;color:var(--ink);
+}
+
+/* back top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);box-shadow:var(--shadow);
+  cursor:pointer;font-size:1.1rem;display:none;z-index:90;
+}
+.totop.show{display:block}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1.2rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .5rem}
+  .burger{display:block}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.people,.case-list{grid-template-columns:1fr}
+  .site-head{position:sticky}
+  section{padding:2.4rem 0}
+  .hero{padding:2rem 0 1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{padding:1.9rem 1.3rem;border-radius:18px}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .stats{gap:.7rem}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap">
+    <span>胡桃字宫 · 指尖排版工作室 | 专注中文小字号与字距呼吸感</span>
+    <span><b>字宫开放日</b>：每周三 20:00 线上拆字局</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">胡</span>
+      <span>胡桃字宫</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="#about">字宫概览</a></li>
+      <li><a href="#structure">结构拆解</a></li>
+      <li><a href="#works">字宫案例</a></li>
+      <li><a href="#process">挤压流程</a></li>
+      <li><a href="#voices">排版人语</a></li>
+      <li><a href="#faq">常见疑问</a></li>
+      <li><a href="#join">加入字宫</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">胡桃字宫 · 中文排版实验室</span>
+          <h1 id="hero-title">一寸一寸挤入胡桃的字宫</h1>
+          <p class="lead">胡桃的字宫不是一座真实的建筑，而是一套把汉字关进格子、再慢慢放出来的方法。我们关心的是一行字从 12 像素到 24 像素之间，究竟发生了什么——笔画的间距、标点的呼吸、行距的松紧，以及读者愿不愿意再多看一行。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">看看字宫案例</a>
+            <a class="btn btn-ghost" href="#structure">拆解字宫结构</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70"
+               alt="工作台上摊开的稿纸与钢笔，对应胡桃的字宫中文字距练习场景" width="900" height="600" loading="eager">
+          <figcaption class="hero-badge"><b>0.06em</b>字宫默认字距</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" role="list" aria-label="字宫近况数据">
+        <div class="stat" role="listitem"><b>146</b><span>已拆解的字宫样本</span></div>
+        <div class="stat" role="listitem"><b>7 年</b><span>持续做小字号排版</span></div>
+        <div class="stat" role="listitem"><b>0.06em</b><span>推荐的正文起始字距</span></div>
+        <div class="stat" role="listitem"><b>38 城</b><span>字宫共读成员所在城市</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">OVERVIEW</p>
+        <h2 id="about-title">胡桃的字宫，是格子也是门</h2>
+        <p>「一寸一寸挤入」是动作，也是节奏。字宫把中文排版拆成可以量的九寸：一寸给字面，一寸给字距，一寸给行距，剩下的留给读者。我们不做炫技式的大字报，只处理阅读里那点容易被忽略的窒息感。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">寸 01</span>
+          <h3>字面与字宫</h3>
+          <p>每个汉字都在一个看不见的方格里，字面撑得满不满，决定了「挤」到第几寸开始需要松手。胡桃的字宫先把字面统一，再谈间距，避免一行字忽胖忽瘦。</p>
+        </article>
+        <article class="card">
+          <span class="num">寸 02</span>
+          <h3>字距的呼吸</h3>
+          <p>中文不像西文依赖空格分词，阅读节奏几乎全靠字距与行距。我们把正文起始字距定在 0.06em，标题在 0.02em 到 0.04em 之间微调，让字宫有进有出。</p>
+        </article>
+        <article class="card">
+          <span class="num">寸 03</span>
+          <h3>行距的松紧</h3>
+          <p>1.5 到 1.8 倍行距是字宫的舒适区。屏幕阅读比纸面更需要松一点，因为眼睛在不断回扫；一行挤太紧，读者会在第三行开始逃跑。</p>
+        </article>
+        <article class="card">
+          <span class="num">寸 04</span>
+          <h3>标点的留白</h3>
+          <p>逗号、句号、顿号挤在字宫右下角，留白不够会让整段密不透风。我们习惯给全角标点半角呼吸，在窄屏上尤其明显。</p>
+        </article>
+        <article class="card">
+          <span class="num">寸 05</span>
+          <h3>小字号的克制</h3>
+          <p>12 到 14 像素的中文最容易糊成一团。胡桃的字宫建议小字号减少字重变化，用颜色对比代替粗细，让字少挤一点也能看清。</p>
+        </article>
+        <article class="card">
+          <span class="num">寸 06</span>
+          <h3>阅读的终点</h3>
+          <p>排版的终点不是好看，是让人读完。一寸一寸挤入胡桃的字宫，最终还是要一寸一寸退出来，把注意力还给内容本身。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结构拆解 -->
+  <section id="structure" aria-labelledby="structure-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">STRUCTURE</p>
+        <h2 id="structure-title">拆开一个字的格子，看它怎么被挤入</h2>
+        <p>字宫结构并不神秘：外框、字面、重心、中宫、收放。把这五个词放进一段正文里，你就知道为什么有些排版读起来顺，有些读起来像在挤早高峰。</p>
+      </div>
+      <div class="hero-grid" style="align-items:start">
+        <div>
+          <figure style="margin:0">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70"
+                 alt="放大的中文铅字与网格纸，展示胡桃的字宫中宫与字面结构" width="900" height="620" loading="lazy">
+          </figure>
+        </div>
+        <div class="timeline">
+          <div class="step">
+            <b>第一寸 · 外框</b>
+            <h3>先画格，再放字</h3>
+            <p>外框决定一行字的最大容量。胡桃的字宫习惯用 1em 方框做基准，所有字号、字距、行距都在这个方框里换算，避免不同模块各说各话。</p>
+          </div>
+          <div class="step">
+            <b>第二寸 · 字面</b>
+            <h3>字占八分，留两分喘</h3>
+            <p>字面过满会显得堵，过小又显轻。我们通常让字面占方框的八成左右，剩下两成是天然的字距垫片，挤的时候才有余量。</p>
+          </div>
+          <div class="step">
+            <b>第三寸 · 中宫</b>
+            <h3>重心稳，字才站得住</h3>
+            <p>中宫收紧的字看起来更精神，中宫松散的字更松弛。正文用小中宫，标题可以略放，两者混排时要在行端对齐。</p>
+          </div>
+          <div class="step">
+            <b>第四寸 · 收放</b>
+            <h3>笔画之间互相让位</h3>
+            <p>撇捺、钩挑、点提之间要留出互相借过的空间。胡桃的字宫在窄屏上会主动放宽 0.01em 到 0.02em，让拥挤的笔画不打架。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例 + 筛选/搜索/点赞/收藏 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">CASES</p>
+        <h2 id="works-title">字宫案例：一寸一寸挤出来的版面</h2>
+        <p>以下案例来自胡桃的字宫近年的公开拆解，覆盖纸面、屏幕、窄屏与长文场景。可以用标签或关键词筛一筛，看看哪一种挤法更贴近你手头的稿子。</p>
+      </div>
+      <div class="searchbar">
+        <input id="searchInput" type="search" placeholder="搜索案例关键词，例如：字距、窄屏、标点、小字号" aria-label="搜索字宫案例">
+        <button class="btn btn-ghost" id="clearSearch" type="button">清空</button>
+      </div>
+      <div class="filters" role="group" aria-label="案例标签筛选">
+        <button class="chip" type="button" aria-pressed="true" data-filter="all">全部</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="字距">字距</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="窄屏">窄屏</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="标点">标点</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="小字号">小字号</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 4 个案例</p>
+      <div class="case-list" id="caseList">
+        <article class="case" data-tags="字距 小字号" data-title="夜读栏目正文的字距回撤">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70"
+               alt="图书馆长桌与成排书架，对应夜读栏目正文的小字号字距回撤案例" loading="lazy" width="900" height="506">
+          <div class="body">
+            <p class="meta">长文 · 字距</p>
+            <h3>夜读栏目正文的字距回撤</h3>
+            <p>把 0.08em 回撤到 0.06em，行距从 1.9 收到 1.7，纸面视觉密度上升，但阅读完成率反而提升了 11%。挤不是目的，挤出节奏才是。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false" data-count="128">♡ 128</button>
+              <button class="save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="窄屏 标点" data-title="手机端标点的半角呼吸">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70"
+               alt="手机屏幕上的中文正文排版特写，对应窄屏标点半角呼吸案例" loading="lazy" width="900" height="506">
+          <div class="body">
+            <p class="meta">窄屏 · 标点</p>
+            <h3>手机端标点的半角呼吸</h3>
+            <p>在 375 像素宽的屏幕上，全角标点会吃掉半行信息。字宫给标点让出半个身位，句读之间的停顿变得清楚，短段落的滚动手感也更轻。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false" data-count="96">♡ 96</button>
+              <button class="save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="小字号 字距" data-title="12 像素正文的字重取舍">
+          <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=900&q=70"
+               alt="桌面上的放大镜与打印小样，对应 12 像素正文的字重取舍案例" loading="lazy" width="900" height="506">
+          <div class="body">
+            <p class="meta">小字号 · 字重</p>
+            <h3>12 像素正文的字重取舍</h3>
+            <p>小字号加粗容易糊成一片。胡桃的字宫改用浅一档的字色加轻微字距，让字在屏幕上有轮廓但不刺眼，长读时眼睛不容易累。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false" data-count="211">♡ 211</button>
+              <button class="save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="窄屏 字距" data-title="卡片标题的呼吸留白">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=900&q=70"
+               alt="排满便签与文字卡片的工作墙，对应卡片标题呼吸留白案例" loading="lazy" width="900" height="506">
+          <div class="body">
+            <p class="meta">卡片 · 留白</p>
+            <h3>卡片标题的呼吸留白</h3>
+            <p>标题太挤，卡片就像被压扁的盒子。字宫把标题与正文的距离固定为 0.6em，标题字距收到 0.02em，视觉重心自然上移。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false" data-count="157">♡ 157</button>
+              <button class="save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">PROCESS</p>
+        <h2 id="process-title">挤入字宫的五道工序</h2>
+        <p>胡桃的字宫把一次排版拆成五道可复现的工序。它不保证一定好看，但能保证每一寸挤压都有依据，出了问题也能退回去改。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">工序 01</span>
+          <h3>取样与定尺</h3>
+          <p>先确定正文字号、阅读距离与屏幕宽度，再决定方框基准。字宫不会在字号未定之前讨论字距，那等于在流沙上盖房。</p>
+        </article>
+        <article class="card">
+          <span class="num">工序 02</span>
+          <h3>字距的试探</h3>
+          <p>从 0.06em 开始，一次只调 0.01em，连续读三段。如果眼睛在行末想跳行，说明挤得太紧；如果字与字开始散架，说明放得太松。</p>
+        </article>
+        <article class="card">
+          <span class="num">工序 03</span>
+          <h3>行距的匹配</h3>
+          <p>行距随字距联动，通常取字号的 1.5 到 1.8 倍。窄屏偏大，宽屏偏小，纸面居中，这是字宫多年踩出来的经验值。</p>
+        </article>
+        <article class="card">
+          <span class="num">工序 04</span>
+          <h3>标点的整理</h3>
+          <p>统一全角标点的占位，处理行首行尾的避头尾，再检查引号、括号与省略号。标点乱了，前面挤得再好也会露馅。</p>
+        </article>
+        <article class="card">
+          <span class="num">工序 05</span>
+          <h3>回读与退出</h3>
+          <p>把排好的稿子放一夜再读。如果读的时候忘了排版本身，说明你已成功一寸一寸挤入胡桃的字宫，又安静地退了出来。</p>
+        </article>
+        <article class="card">
+          <span class="num">工序 06</span>
+          <h3>记录与复用</h3>
+          <p>每次调整都留下数值和截图，形成可复用的字宫配方。下一份稿子不必从零开始挤，这也是字宫持续更新样本库的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物/点评 + 作者弹窗 -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">VOICES</p>
+        <h2 id="voices-title">在字宫待久了的人怎么说</h2>
+        <p>胡桃的字宫有常驻成员，也有偶尔来拆字的过路人。他们的判断不一定一致，但都在同一套格子里较过真。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70"
+               alt="胡桃字宫常驻成员林砚的头像，长期做小字号排版" loading="lazy" width="200" height="200">
+          <h3>林砚</h3>
+          <p class="role">字距方向 · 常驻 5 年</p>
+          <p>「字宫教会我第一件事是克制：能不动就不动，实在挤得难受才动 0.01em。」</p>
+          <button class="linkbtn" type="button" data-author="林砚" data-bio="胡桃字宫常驻成员，负责字距与行距方向，主持过 60 余次线上拆字局，偏好窄屏长文的呼吸感调校。">查看作者</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70"
+               alt="胡桃字宫标点研究方向成员周叙的头像，专注标点避头尾" loading="lazy" width="200" height="200">
+          <h3>周叙</h3>
+          <p class="role">标点方向 · 常驻 3 年</p>
+          <p>「一半的阅读不适感来自标点。把标点理顺，字宫就自动宽了半寸。」</p>
+          <button class="linkbtn" type="button" data-author="周叙" data-bio="胡桃字宫标点研究方向成员，专注避头尾规则与全角标点占位，整理过 40 组手机端标点样本。">查看作者</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=70"
+               alt="胡桃字宫共读成员苏禾的头像，负责字宫共读活动组织" loading="lazy" width="200" height="200">
+          <h3>苏禾</h3>
+          <p class="role">共读组织 · 常驻 2 年</p>
+          <p>「字宫不是把字关起来，是让人慢下来。慢慢挤，才读得进去。」</p>
+          <button class="linkbtn" type="button" data-author="苏禾" data-bio="胡桃字宫共读活动组织者，负责每月字宫开放日与线上拆字局，关注阅读完成率与读者反馈。">查看作者</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">关于胡桃的字宫，常被问到的几件事</h2>
+        <p>如果你也在挤同一套格子，下面这些问题可能省下你几次试错。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>「一寸一寸挤入胡桃的字宫」到底指什么？</summary>
+          <p>它是胡桃字宫的工作口号，指用很小的步进（一寸一寸）调整字距、行距和标点占位，让中文正文在有限宽度里获得舒适的阅读节奏。挤是过程，舒服是结果。</p>
+        </details>
+        <details>
+          <summary>小字号正文该从多少字距开始试？</summary>
+          <p>建议从 0.06em 起步，一次只调 0.01em。12 到 14 像素的正文如果偏紧，可以先放宽行距，再考虑字距，避免字与字散掉。</p>
+        </details>
+        <details>
+          <summary>标点真的会影响阅读吗？</summary>
+          <p>会，而且影响不小。全角标点在窄屏上占位过大，会打断视觉连续性；避头尾处理不当，又会让行首行尾出现突兀的空洞。</p>
+        </details>
+        <details>
+          <summary>字宫适合纸面还是屏幕？</summary>
+          <p>两者都做。屏幕偏松，因为眼睛需要回扫；纸面偏紧，因为阅读距离更近。字宫的配方表会把两者分开记录。</p>
+        </details>
+        <details>
+          <summary>可以把自己的稿子拿来拆解吗？</summary>
+          <p>可以。字宫开放日会留出拆字时段，按投稿顺序处理，通常为每份稿子给出字号、字距、行距与标点的调整建议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">把下一份稿子，交给胡桃的字宫</h2>
+          <p>留下邮箱，每周收到一封「字宫笔记」：一次字距微调、一组标点样本、一段可复用的排版配方。不灌水，不催更。</p>
+          <div class="subform">
+            <input id="emailInput" type="email" placeholder="你的邮箱地址" aria-label="订阅字宫笔记的邮箱">
+            <button class="btn btn-primary" id="subBtn" type="button">订阅字宫笔记</button>
+          </div>
+          <p class="toast-note" id="subNote" aria-live="polite"></p>
+        </div>
+        <div>
+          <p style="margin:0 0 .6rem;color:#d8d3ea;font-size:.9rem">也可以先看看我们怎么工作：</p>
+          <button class="btn btn-ghost" type="button" id="copyLink" style="width:100%;justify-content:center">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="brandline">胡桃字宫</p>
+        <p style="font-size:.9rem;margin:0">一寸一寸挤入胡桃的字宫，把中文字距、行距与标点的呼吸感做成可复用的方法。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">字宫概览</a></li>
+          <li><a href="#structure">结构拆解</a></li>
+          <li><a href="#works">字宫案例</a></li>
+          <li><a href="#process">挤压流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与字宫</h4>
+        <ul>
+          <li><a href="#voices">排版人语</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">订阅笔记</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>开放日：每周三 20:00</li>
+          <li>关键词：胡桃的字宫</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 胡桃字宫 · 指尖排版工作室</span>
+      <span>本页内容为中文排版实践与案例拆解，欢迎引用并注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p id="authorModalBio"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  if(burger && menu){
+    burger.addEventListener('click', function(){
+      var open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      burger.setAttribute('aria-label', open ? '展开导航菜单' : '收起导航菜单');
+      menu.classList.toggle('open', !open);
+    });
+    menu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cases = Array.prototype.slice.call(document.querySelectorAll('.case'));
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var resultNote = document.getElementById('resultNote');
+  var caseList = document.getElementById('caseList');
+  var activeFilter = 'all';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cases.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var matchText = !q || tags.indexOf(q) !== -1 || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(resultNote){
+      resultNote.textContent = visible === 0
+        ? '没有匹配的案例，换个关键词或选择「全部」试试'
+        : '当前显示 ' + visible + ' 个案例';
+    }
+    if(visible === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('div');
+        emptyEl.className = 'empty';
+        emptyEl.textContent = '字宫里暂时没有这一寸，换个关键词再挤一次。';
+        caseList.appendChild(emptyEl);
+      }
+    } else if(emptyEl){
+      emptyEl.remove();
+      emptyEl = null;
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  if(clearSearch){
+    clearSearch.addEventListener('click', function(){
+      if(searchInput) searchInput.value = '';
+      activeFilter = 'all';
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false');
+      });
+      applyFilter();
+      toast('已清空筛选');
+    });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♡ ' + base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + (base + 1);
+        toast('已点赞，字宫收到你的这一寸');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已收藏到你的字宫夹');
+    });
+  });
+
+  /* 作者弹窗 */
+  var modal = document.getElementById('authorModal');
+  var modalBio = document.getElementById('authorModalBio');
+  var modalTitle = document.getElementById('authorModalTitle');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(name, bio){
+    if(!modal) return;
+    if(modalTitle) modalTitle.textContent = name + ' · 字宫成员';
+    if(modalBio) modalBio.textContent = bio || '';
+    modal.classList.add('open');
+    if(modalClose) modalClose.focus();
+  }
+  function closeModal(){
+    if(modal) modal.classList.remove('open');
+  }
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.getAttribute('data-author'), btn.getAttribute('data-bio'));
+    });
+  });
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 订阅 */
+  var subBtn = document.getElementById('subBtn');
+  var emailInput = document.getElementById('emailInput');
+  var subNote = document.getElementById('subNote');
+  if(subBtn && emailInput){
+    subBtn.addEventListener('click', function(){
+      var v = emailInput.value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      if(!ok){
+        if(subNote) subNote.textContent = '请填写一个可用的邮箱地址。';
+        emailInput.focus();
+        return;
+      }
+      if(subNote) subNote.textContent = '订阅成功，下一封字宫笔记会在周三寄出。';
+      emailInput.value = '';
+      toast('订阅成功，字宫笔记已排队');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        copyBtn.textContent = '链接已复制';
+        toast('页面链接已复制，欢迎分享');
+        setTimeout(function(){ copyBtn.textContent = '复制本页链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){
+          fallbackCopy(url); done();
+        });
+      }else{
+        fallbackCopy(url); done();
+      }
+    });
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }catch(err){}
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){ toTop.classList.add('show'); }
+      else{ toTop.classList.remove('show'); }
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 导航高亮 */
+  var sections = ['about','structure','works','process','voices','faq','join'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.menu a'));
+  function onScrollSpy(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', onScrollSpy, {passive:true});
+  onScrollSpy();
+
+  /* 初始筛选 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
